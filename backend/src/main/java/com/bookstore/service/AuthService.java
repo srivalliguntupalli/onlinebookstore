@@ -1,0 +1,16 @@
+package com.bookstore.service;
+
+import com.bookstore.dto.request.ForgotPasswordRequest;
+import com.bookstore.dto.request.LoginRequest;
+import com.bookstore.dto.request.RegisterRequest;
+import com.bookstore.dto.response.ApiResponse;
+import com.bookstore.dto.response.AuthResponse;
+
+public interface AuthService {
+
+    AuthResponse register(RegisterRequest request);
+
+    AuthResponse login(LoginRequest request);
+
+    ApiResponse forgotPassword(ForgotPasswordRequest request);
+}

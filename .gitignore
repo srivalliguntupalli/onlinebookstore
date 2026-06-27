@@ -1,0 +1,30 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node and React
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
